@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/factory/
 스타일 이름: idea_factory (M12·E9)
+지침서 버전: v1.0 (2026-12-30)
 
 아무것도 없는 머그가 공장을 지나 내 캐릭터 머그가 된다. 제목 아래의 줄이 벨트가 되어 머그를 옮기는 것이 이 스타일의 상징이다.
 

@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/film/
 스타일 이름: 여러 스타일 묶음
+지침서 버전: v1.0 (2026-12-30)
 
 짧은 영상을 골라 보는 작은 극장. 포스터와 카드에서는 앞줄의 빈 분홍 의자가 보는 사람의 자리다.
 

@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/spring/
 스타일 이름: 없음
+지침서 버전: v1.0 (2026-12-30)
 
 파란 글자 두 줄이 화면을 채우고, 첫 줄의 말만 바꾸면 새 포스터가 된다. 봄에는 / 아침부터 / 퇴근하고.
 

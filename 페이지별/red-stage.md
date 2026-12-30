@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/red-stage/
 스타일 이름: red_stage (M11·E8)
+지침서 버전: v1.0 (2026-12-30)
 
 검정과 빨강의 방송 무대에 3D 장난감 인물과 은색 입체 글자가 등장한다. 크게 알리는 날의 예고편 같은 스타일이다.
 

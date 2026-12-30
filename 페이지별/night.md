@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/night/
 스타일 이름: 야간 인스타툰
+지침서 버전: v1.0 (2026-12-30)
 
 직장인 다온과 밤톨이 저녁 6시에서 9시 40분까지 보내는 하루를 만화로 읽는다. 야간 과정만 다룬다.
 

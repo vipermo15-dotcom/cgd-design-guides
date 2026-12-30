@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/bus-road/
 스타일 이름: bus_road (M13·E10)
+지침서 버전: v1.0 (2026-12-30)
 
 「디자인행」 마을버스를 타고 한강진역에서 학과까지 온다. 버스와 연필 든 인물이 크고, 한옥과 남산은 멀리 작고 옅다.
 

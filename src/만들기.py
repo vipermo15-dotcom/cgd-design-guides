@@ -7,6 +7,7 @@ S=Path(__file__).resolve().parent;G=S.parent;B=G.parent;sys.path.insert(0,str(S)
 from 내용1 import G1
 from 내용2 import G2
 P={**G1,**G2};J=json.loads((S/'실측.json').read_text());REPO='https://github.com/vipermo15-dotcom/cgd-design-guides';PUB='https://vipermo15-dotcom.github.io/cgd-recruit-landing/'
+VJ=json.loads((G/'버전.json').read_text());VER=lambda k:(lambda x:f"v{x['버전']} ({x['날짜']})")(VJ['페이지'].get(k,VJ))
 TH={'136':'h136','4cut':'cut4','fields':'field-dot'};TD=B/'랜딩페이지_대시보드_최종안_2026-12-27/thumbs'
 def consts(f):
     d={}
@@ -54,6 +55,7 @@ def body(k,up='../'):
 
 공개 페이지: {PUB}{g['주소']}
 스타일 이름: {g['별명']}
+지침서 버전: {VER(k)}
 
 {g['핵심']}
 {pics('랜딩.jpg','랜딩 첫 화면')}
@@ -125,6 +127,8 @@ def main():
     rows='\n'.join(f"\n### {t}\n\n| 페이지 | 넣을 이름 | 카드 | 포스터 | 리플렛 | 세로 | 가로 |\n|---|---|---|---|---|---|---|\n"+'\n'.join(f"| [{P[k]['이름']}](페이지별/{k}.md) | `{k}` | {' | '.join(ok(k,n) for n in('cards','poster','leaf','v','h'))} |" for k in L) for t,L in ALL)
     (G/'README.md').write_text(f"""# 컴퓨터그래픽디자인과 홍보물 디자인 제작 지침서
 
+**버전 v{VJ['버전']}** ({VJ['날짜']}). 학과 정보: {VJ['공고대조']}
+
 랜딩페이지 {len(P)}곳의 카드뉴스, 포스터, 양면 3단 리플렛, 모션그래픽(세로·가로)을 같은 디자인으로 다시 만들거나 이어서 만들기 위한 지침이다. Codex가 읽고 바로 작업할 수 있게 썼다.
 
 ## Codex에 붙여 넣을 요청문
@@ -143,6 +147,14 @@ def main():
 
 「없음」은 아직 만들지 않은 것이다. 페이지별 지침에 새로 만드는 방법을 적어 두었다.
 {rows}
+
+## 버전 기록
+
+| 버전 | 날짜 | 바뀐 내용 |
+|---|---|---|
+{chr(10).join(f"| v{x['버전']} | {x['날짜']} | {x['내용']} |" for x in VJ['기록'])}
+
+번호는 `버전.json`에서 관리한다. 디자인이나 규격이 바뀌면 앞자리를, 날짜와 문구만 고치면 뒷자리를 올린다. 한 페이지만 고쳤을 때는 「페이지」에 그 페이지의 버전과 날짜를 적는다.
 
 ## 그 밖의 파일
 
@@ -176,6 +188,6 @@ description: 컴퓨터그래픽디자인과 랜딩페이지 {len(P)}곳의 카�
 {chr(10).join(f"| {k} | {g['이름']} | {g['별명']} |" for k,g in P.items())}
 """)
     down=lambda t:re.sub(r'(?m)^(#+) ',r'#\1 ',t)
-    (G/'전체_한파일.md').write_text(clean(f"# 홍보물 디자인 제작 지침서 전체\n\n공통 지침과 {len(P)}곳의 페이지별 지침을 묶었다.\n\n"+down(ct)+'\n'+'\n---\n\n'.join(down(body(k,'')) for _,L in ALL for k in L)))
+    (G/'전체_한파일.md').write_text(clean(f"# 홍보물 디자인 제작 지침서 전체\n\n버전 v{VJ['버전']} ({VJ['날짜']})\n\n공통 지침과 {len(P)}곳의 페이지별 지침을 묶었다.\n\n"+down(ct)+'\n'+'\n---\n\n'.join(down(body(k,'')) for _,L in ALL for k in L)))
     print(len(P),{k:len(prompts(k)) for k in P})
 main()

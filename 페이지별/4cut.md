@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/4cut/
 스타일 이름: 네컷 만화
+지침서 버전: v1.0 (2026-12-30)
 
 흑백 만화의 마지막 칸이 비어 있고, 그 칸이 보는 사람의 차례다. 노란 테이프가 모든 결과물을 잇는다.
 

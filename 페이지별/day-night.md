@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/day-night/
 스타일 이름: 흑백 잡지형
+지침서 버전: v1.0 (2026-12-30)
 
 같은 학과의 낮과 밤을 패션 잡지 화보처럼 나란히 보여 준다. 시각이 가장 큰 글자다.
 

@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/dot-classroom/
 스타일 이름: dot_class (M10·E7)
+지침서 버전: v1.0 (2026-12-30)
 
 네모 점으로 그린 우리 교실에 물건이 하나씩 채워진다. 창 틀과 아래쪽 물건 칸이 진행 상태를 보여 준다.
 

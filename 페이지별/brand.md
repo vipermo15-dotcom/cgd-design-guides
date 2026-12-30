@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/brand/
 스타일 이름: 브랜드디자인
+지침서 버전: v1.0 (2026-12-30)
 
 이름 하나에 글꼴, 색, 물건을 입히면 브랜드가 된다. 이름표를 단 거위가 크게 외친다.
 

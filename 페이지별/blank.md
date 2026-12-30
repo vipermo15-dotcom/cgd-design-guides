@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/blank/
 스타일 이름: 편집디자인
+지침서 버전: v1.0 (2026-12-30)
 
 잡지의 빈 쪽을 채워 가는 과정이 곧 수업이다. 제목 두 글자 사이에 고양이가 앉아 빈자리를 지킨다.
 

@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/reserved/
 스타일 이름: walk_path
+지침서 버전: v1.0 (2026-12-30)
 
 이미 예약접수한 분이 다시 접수해야 한다는 사실 하나만 전한다. 학과 자랑보다 방법과 기간이 먼저다.
 

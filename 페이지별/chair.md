@@ -2,6 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/chair/
 스타일 이름: twist_cf (M09)
+지침서 버전: v1.0 (2026-12-30)
 
 어두운 작업실에서 세 사람이 작은 블록 교실을 지나치게 진지하게 다룬다. 마지막에 그 빈 의자가 보는 사람의 자리임이 밝혀진다.
 
