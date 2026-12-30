@@ -1,0 +1,1298 @@
+{
+ "root": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-ExtraBold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "short_jan_30s_9x16.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "promo_jan_90s_narration.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": true
+   }
+  ]
+ },
+ "factory": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-ExtraBold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "factory_90s_9x16.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "factory_90s_16x9.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": true
+   }
+  ]
+ },
+ "walk": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-ExtraBold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "walk60-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 60.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "walk60-h.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 60.0,
+    "audio": true
+   }
+  ]
+ },
+ "reserved": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  }
+ },
+ "red-stage": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": []
+  },
+  "v": [
+   {
+    "file": "film-tall.mp4",
+    "size": [
+     810,
+     1440
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-wide.mp4",
+    "size": [
+     1600,
+     900
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": false
+   }
+  ]
+ },
+ "chair": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "v": [
+   {
+    "file": "film.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 63.0,
+    "audio": true
+   }
+  ]
+ },
+ "dot-classroom": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-ExtraBold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "dot90-tall.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "dot90-wide.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": true
+   }
+  ]
+ },
+ "film": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "v": [
+   {
+    "file": "dot-30.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   },
+   {
+    "file": "pencil-8.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 24.0,
+    "sec": 8.0,
+    "audio": false
+   }
+  ]
+ },
+ "e8": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "v": [
+   {
+    "file": "tall.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "wide.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": true
+   }
+  ]
+ },
+ "dot90": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "v": [
+   {
+    "file": "vertical-30.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "horizontal-30.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "interactive": {
+  "cards": {
+   "n": 4,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "v": [
+   {
+    "file": "short_jan_30s_9x16.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "promo_jan_90s_narration.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 90.0,
+    "audio": true
+   }
+  ]
+ },
+ "series": {
+  "v": [
+   {
+    "file": "ep1.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 45.0,
+    "audio": true
+   },
+   {
+    "file": "ep8.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 45.0,
+    "audio": true
+   }
+  ]
+ },
+ "bus-road": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-ExtraBold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "road-tall.mp4",
+    "size": [
+     720,
+     1280
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "road-wide.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "fields": {},
+ "spring": {
+  "cards": {
+   "n": 3,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-spring-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-spring-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "136": {
+  "poster": {
+   "files": 2,
+   "mm": [
+    [
+     297,
+     420
+    ],
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Galmuri11-Bold",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-136-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-136-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "night": {
+  "cards": {
+   "n": 7,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    "",
+    "Jua-Regular"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Jua-Regular",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "night-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 50.6,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "night-h.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 50.6,
+    "audio": true
+   }
+  ]
+ },
+ "4cut": {
+  "cards": {
+   "n": 8,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 2,
+   "mm": [
+    [
+     297,
+     420
+    ],
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    "",
+    "GasoekOne-Regular"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "GasoekOne-Regular",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "goods": {
+  "cards": {
+   "n": 7,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 2,
+   "mm": [
+    [
+     297,
+     420
+    ],
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "blank": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    "",
+    "NanumPen-Regular"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "NanumPen-Regular",
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "type": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "brand": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    "",
+    "NanumMyeongjoExtraBold"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "NanumMyeongjoExtraBold",
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "package": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    "",
+    "GasoekOne-Regular"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "GasoekOne-Regular",
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ },
+ "day-night": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    "Helvetica",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "day-night.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 24.0,
+    "sec": 25.0,
+    "audio": false
+   }
+  ]
+ },
+ "desk": {
+  "cards": {
+   "n": 7,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Bold",
+    "Pretendard-ExtraBold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "video.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 24.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
+ }
+}
