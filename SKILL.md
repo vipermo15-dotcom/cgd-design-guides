@@ -5,7 +5,7 @@ description: 컴퓨터그래픽디자인과 랜딩페이지 25곳의 카드뉴�
 
 # 홍보물 디자인 지침 사용법
 
-1. 이 폴더에 `공통지침.md`가 없으면 `gh repo clone vipermo15-dotcom/cgd-design-guides`로 내려받는다.
+1. 이 폴더에 `공통지침.md`가 없으면 `git clone https://github.com/vipermo15-dotcom/cgd-design-guides`로 내려받는다.
 2. `공통지침.md`를 끝까지 읽는다.
 3. 아래 표에서 페이지를 찾아 `페이지별/<이름>.md`를 읽고 `참고그림/<이름>/`의 그림을 모두 열어 본다.
 4. 원본 폴더가 있으면 복사해서 고친다. 없으면 지침과 참고 그림으로 새로 만든다.

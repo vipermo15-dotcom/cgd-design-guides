@@ -109,7 +109,7 @@ def body(k,up='../'):
 """
 ALL=[('일반 모집','root factory walk reserved red-stage bus-road e8 interactive'.split()),('이야기와 영상','chair film series 4cut night'.split()),('수업과 분야','dot-classroom dot90 fields blank type brand package goods'.split()),('광고와 정보','spring 136 day-night desk'.split())]
 assert sorted(sum((x for _,x in ALL),[]))==sorted(P)
-def req(k):return f"""{REPO} 저장소를 gh로 내려받아 README.md, 공통지침.md, 페이지별/{k}.md를 순서대로 읽고 참고그림/{k}의 그림을 열어 본 뒤 작업해 줘.
+def req(k):return f"""{REPO} 저장소를 내려받아 README.md, 공통지침.md, 페이지별/{k}.md를 순서대로 읽고 참고그림/{k}의 그림을 열어 본 뒤 작업해 줘.
 내려받을 수 없으면 이 Mac의 ~/Desktop/27컴그홍보/{G.name}/ 폴더를 읽어 줘.
 만들 것: 카드뉴스 / 포스터 / 양면 3단 리플렛 / 모션그래픽 세로·가로 (필요한 것만 남기기)
 바꿀 내용: (없으면 지침 그대로)
@@ -147,7 +147,7 @@ def main():
 ## 그 밖의 파일
 
 - [전체_한파일.md](전체_한파일.md): 공통 지침과 {len(P)}곳의 지침을 한 문서로 묶은 것
-- `지침서.html`: 내려받아 브라우저에서 그림과 함께 보는 판
+- [웹으로 보기](https://vipermo15-dotcom.github.io/cgd-design-guides/): 설치 없이 그림과 함께 보는 판(`index.html`, `지침서.html`과 같은 내용)
 - [SKILL.md](SKILL.md): Codex 스킬로 설치할 때 쓰는 파일
 - `src/`: 이 지침서를 만드는 파일. 내용을 고치면 `src/내용1.py`, `내용2.py`, `글/공통지침.md`를 고치고 `src/만들기.py`를 실행한다
 
@@ -162,7 +162,7 @@ description: 컴퓨터그래픽디자인과 랜딩페이지 {len(P)}곳의 카�
 
 # 홍보물 디자인 지침 사용법
 
-1. 이 폴더에 `공통지침.md`가 없으면 `gh repo clone vipermo15-dotcom/cgd-design-guides`로 내려받는다.
+1. 이 폴더에 `공통지침.md`가 없으면 `git clone https://github.com/vipermo15-dotcom/cgd-design-guides`로 내려받는다.
 2. `공통지침.md`를 끝까지 읽는다.
 3. 아래 표에서 페이지를 찾아 `페이지별/<이름>.md`를 읽고 `참고그림/<이름>/`의 그림을 모두 열어 본다.
 4. 원본 폴더가 있으면 복사해서 고친다. 없으면 지침과 참고 그림으로 새로 만든다.

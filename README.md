@@ -7,7 +7,7 @@
 `walk` 자리에 아래 표의 「넣을 이름」을 넣는다.
 
 ```text
-https://github.com/vipermo15-dotcom/cgd-design-guides 저장소를 gh로 내려받아 README.md, 공통지침.md, 페이지별/walk.md를 순서대로 읽고 참고그림/walk의 그림을 열어 본 뒤 작업해 줘.
+https://github.com/vipermo15-dotcom/cgd-design-guides 저장소를 내려받아 README.md, 공통지침.md, 페이지별/walk.md를 순서대로 읽고 참고그림/walk의 그림을 열어 본 뒤 작업해 줘.
 내려받을 수 없으면 이 Mac의 ~/Desktop/27컴그홍보/디자인지침서_코덱스공유_2026-12-30/ 폴더를 읽어 줘.
 만들 것: 카드뉴스 / 포스터 / 양면 3단 리플렛 / 모션그래픽 세로·가로 (필요한 것만 남기기)
 바꿀 내용: (없으면 지침 그대로)
@@ -70,7 +70,7 @@ https://github.com/vipermo15-dotcom/cgd-design-guides 저장소를 gh로 내려�
 ## 그 밖의 파일
 
 - [전체_한파일.md](전체_한파일.md): 공통 지침과 25곳의 지침을 한 문서로 묶은 것
-- `지침서.html`: 내려받아 브라우저에서 그림과 함께 보는 판
+- [웹으로 보기](https://vipermo15-dotcom.github.io/cgd-design-guides/): 설치 없이 그림과 함께 보는 판(`index.html`, `지침서.html`과 같은 내용)
 - [SKILL.md](SKILL.md): Codex 스킬로 설치할 때 쓰는 파일
 - `src/`: 이 지침서를 만드는 파일. 내용을 고치면 `src/내용1.py`, `내용2.py`, `글/공통지침.md`를 고치고 `src/만들기.py`를 실행한다
 
