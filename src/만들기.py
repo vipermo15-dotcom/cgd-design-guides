@@ -49,7 +49,8 @@ def body(k,up='../'):
     j=J.get(k,{});cs='\n'.join(f'{i}. {x}' for i,x in enumerate(g['카드'],1)) if j.get('cards') else li(g['카드'])
     if k=='spring':cs='\n'.join(f'{i}. {x}' for i,x in enumerate(g['카드'][:3],1))+'\n\n'+g['카드'][3]
     pr=prompts(k)
-    return f"""# {g['이름']}: {g['제목']}
+    T=g['제목'].replace(' /','')
+    return f"""# {g['이름']}{'' if T==g['이름'] else ': '+T}
 
 공개 페이지: {PUB}{g['주소']}
 스타일 이름: {g['별명']}
@@ -121,14 +122,14 @@ def main():
         (G/'페이지별'/f'{k}.md').write_text(clean(body(k)))
     ct=(S/'글/공통지침.md').read_text();(G/'공통지침.md').write_text(ct)
     ok=lambda k,n:'있음' if J.get(k,{}).get(n) else '없음'
-    rows='\n'.join(f"\n### {t}\n\n| 페이지 | 카드 | 포스터 | 리플렛 | 세로 | 가로 |\n|---|---|---|---|---|---|\n"+'\n'.join(f"| [{P[k]['이름']}](페이지별/{k}.md) | {' | '.join(ok(k,n) for n in('cards','poster','leaf','v','h'))} |" for k in L) for t,L in ALL)
+    rows='\n'.join(f"\n### {t}\n\n| 페이지 | 넣을 이름 | 카드 | 포스터 | 리플렛 | 세로 | 가로 |\n|---|---|---|---|---|---|---|\n"+'\n'.join(f"| [{P[k]['이름']}](페이지별/{k}.md) | `{k}` | {' | '.join(ok(k,n) for n in('cards','poster','leaf','v','h'))} |" for k in L) for t,L in ALL)
     (G/'README.md').write_text(f"""# 컴퓨터그래픽디자인과 홍보물 디자인 제작 지침서
 
 랜딩페이지 {len(P)}곳의 카드뉴스, 포스터, 양면 3단 리플렛, 모션그래픽(세로·가로)을 같은 디자인으로 다시 만들거나 이어서 만들기 위한 지침이다. Codex가 읽고 바로 작업할 수 있게 썼다.
 
 ## Codex에 붙여 넣을 요청문
 
-`walk` 자리에 아래 표의 페이지 이름(문서 파일 이름)을 넣는다.
+`walk` 자리에 아래 표의 「넣을 이름」을 넣는다.
 
 ```text
 {req('walk')}
@@ -146,6 +147,7 @@ def main():
 ## 그 밖의 파일
 
 - [전체_한파일.md](전체_한파일.md): 공통 지침과 {len(P)}곳의 지침을 한 문서로 묶은 것
+- `지침서.html`: 내려받아 브라우저에서 그림과 함께 보는 판
 - [SKILL.md](SKILL.md): Codex 스킬로 설치할 때 쓰는 파일
 - `src/`: 이 지침서를 만드는 파일. 내용을 고치면 `src/내용1.py`, `내용2.py`, `글/공통지침.md`를 고치고 `src/만들기.py`를 실행한다
 

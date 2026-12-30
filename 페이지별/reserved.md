@@ -1,4 +1,4 @@
-# 예약접수자 안내: 1월에 다시 / 접수해 주세요
+# 예약접수자 안내: 1월에 다시 접수해 주세요
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/reserved/
 스타일 이름: walk_path

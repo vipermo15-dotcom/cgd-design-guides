@@ -1,4 +1,4 @@
-# 관심 분야 도트 교실: 배운 조각을 맞추면 / 작품이 됩니다
+# 관심 분야 도트 교실: 배운 조각을 맞추면 작품이 됩니다
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/fields/
 스타일 이름: dot_class

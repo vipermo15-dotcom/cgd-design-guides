@@ -1,4 +1,4 @@
-# 빈 쪽: 빈 쪽
+# 빈 쪽
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/blank/
 스타일 이름: 편집디자인

@@ -1,4 +1,4 @@
-# 의자 하나: 의자 하나가 / 비어 있습니다
+# 의자 하나: 의자 하나가 비어 있습니다
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/chair/
 스타일 이름: twist_cf (M09)

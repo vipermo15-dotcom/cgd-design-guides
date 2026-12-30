@@ -1,4 +1,4 @@
-# 뜯는 곳: 뜯는 / 곳
+# 뜯는 곳
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/package/
 스타일 이름: 패키지디자인

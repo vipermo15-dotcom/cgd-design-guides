@@ -1,4 +1,4 @@
-# 퇴근하면, 그려요: 퇴근하면, / 그려요.
+# 퇴근하면, 그려요: 퇴근하면, 그려요.
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/night/
 스타일 이름: 야간 인스타툰

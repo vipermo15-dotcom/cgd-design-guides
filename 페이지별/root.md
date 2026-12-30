@@ -1,4 +1,4 @@
-# 대표 페이지: 상상을 그려요. / 디자인으로.
+# 대표 페이지: 상상을 그려요. 디자인으로.
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/
 스타일 이름: blue_class

@@ -1,4 +1,4 @@
-# 디자인으로 가는 길: 디자인으로 / 가는 길
+# 디자인으로 가는 길
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/bus-road/
 스타일 이름: bus_road (M13·E10)

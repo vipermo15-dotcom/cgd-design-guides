@@ -1,4 +1,4 @@
-# 봄에는 디자인: 봄에는 / 디자인
+# 봄에는 디자인
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/spring/
 스타일 이름: 없음

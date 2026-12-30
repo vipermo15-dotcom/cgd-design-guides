@@ -1,4 +1,4 @@
-# 인터랙티브: 에이전트로 일하고, / 캐릭터를 IP로.
+# 인터랙티브: 에이전트로 일하고, 캐릭터를 IP로.
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/interactive/
 스타일 이름: type_3d

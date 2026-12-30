@@ -1,4 +1,4 @@
-# 산책길: 상상을 그려요, / 디자인으로.
+# 산책길: 상상을 그려요, 디자인으로.
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/walk/
 스타일 이름: walk_path (E6)

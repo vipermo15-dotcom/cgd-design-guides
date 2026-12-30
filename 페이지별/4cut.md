@@ -1,4 +1,4 @@
-# 다음 컷은, 디자인: 다음 컷은, / 디자인
+# 다음 컷은, 디자인
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/4cut/
 스타일 이름: 네컷 만화

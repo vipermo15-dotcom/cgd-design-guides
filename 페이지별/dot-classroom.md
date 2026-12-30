@@ -1,4 +1,4 @@
-# 도트 교실: 오늘은 뭘 / 만들어 볼까요?
+# 도트 교실: 오늘은 뭘 만들어 볼까요?
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/dot-classroom/
 스타일 이름: dot_class (M10·E7)

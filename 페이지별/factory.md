@@ -1,4 +1,4 @@
-# 상상공장: 빈 머그가 / 굿즈가 되기까지
+# 상상공장: 빈 머그가 굿즈가 되기까지
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/factory/
 스타일 이름: idea_factory (M12·E9)

@@ -1,4 +1,4 @@
-# Day & Night: Day & Night
+# Day & Night
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/day-night/
 스타일 이름: 흑백 잡지형
@@ -71,7 +71,7 @@
 
 ## 모션그래픽 가로
 
-- 아직 없음
+- 아직 없음. 세로와 같은 25초, 24fps로 만든다
 - 화면을 반으로 나눠 왼쪽은 낮, 오른쪽은 밤. 가운데 선이 좌우로 움직이며 09:00과 18:30을 보여 주고, 마지막에 접수 안내로 합쳐진다
 
 ## 조심할 점

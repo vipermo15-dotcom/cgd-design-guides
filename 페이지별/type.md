@@ -1,4 +1,4 @@
-# 한 글자 차이: 한 글자 / 차이
+# 한 글자 차이
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/type/
 스타일 이름: 타이포그래피

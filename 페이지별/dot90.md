@@ -1,4 +1,4 @@
-# E4 DOT 90: 디자인과 AI로 / 무엇을 만들까요?
+# E4 DOT 90: 디자인과 AI로 무엇을 만들까요?
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/dot90/
 스타일 이름: dot_ivory (M08)

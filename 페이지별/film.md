@@ -1,4 +1,4 @@
-# 영상 3편 모음: 의자 하나는 / 비워 뒀어요
+# 영상 3편 모음: 의자 하나는 비워 뒀어요
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/film/
 스타일 이름: 여러 스타일 묶음

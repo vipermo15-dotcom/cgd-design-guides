@@ -1,4 +1,4 @@
-# 레드 스테이지: 상상을 그려요, / 디자인으로.
+# 레드 스테이지: 상상을 그려요, 디자인으로.
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/red-stage/
 스타일 이름: red_stage (M11·E8)

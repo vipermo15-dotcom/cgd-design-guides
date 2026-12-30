@@ -1,4 +1,4 @@
-# 이름값: 이름값
+# 이름값
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/brand/
 스타일 이름: 브랜드디자인
