@@ -2,7 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/fields/
 스타일 이름: dot_class
-지침서 버전: v1.0 (2026-12-30)
+지침서 버전: v1.1 (2026-12-31)
 
 편집, 타이포, 브랜드, 상자, 콘텐츠 마케팅, 촬영, 숏폼을 직접 해 보고 고르는 열한 페이지. 분야마다 체험이 주인공이다.
 

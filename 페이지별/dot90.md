@@ -2,7 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/dot90/
 스타일 이름: dot_ivory (M08)
-지침서 버전: v1.0 (2026-12-30)
+지침서 버전: v1.1 (2026-12-31)
 
 아이보리 바탕, 먹색 선, 둥근 닷 로봇이 수업 결과물을 하나씩 보여 준다.
 

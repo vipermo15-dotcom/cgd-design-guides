@@ -17,7 +17,7 @@ def consts(f):
             except ValueError:pass
     return d
 PO=consts('랜딩페이지_포스터_시안_2026-12-26/그림생성.py');KO=consts('카드뉴스_고도화_시안_2026-12-26/그림생성.py')
-W={'night':'야간_인스타툰_한벌_시안_2026-12-28/원화','4cut':'네컷만화_랜딩시안_2026-12-28/src/원화','goods':'굿즈_랜딩시안_2026-12-28/src/원화','blank':'편집디자인_랜딩시안_2026-12-29/src/원화','brand':'브랜드디자인_랜딩시안_2026-12-29/src/원화','package':'패키지_랜딩시안_2026-12-29/src/원화','spring':'광고포스터_랜딩시안_2026-12-28/src/원본','136':'광고포스터_랜딩시안_2026-12-28/src/원본','day-night':'주야간_DayNight_개선시안_2026-12-29/원화','desk':'인포그래픽_랜딩시안_2026-12-30/원화','fields':'관심분야_가_디자인골목_2026-12-28/src/사진원본'}
+W={'night':'야간_인스타툰_한벌_시안_2026-12-28/원화','4cut':'네컷만화_랜딩시안_2026-12-28/src/원화','goods':'굿즈_랜딩시안_2026-12-28/src/원화','blank':'편집디자인_랜딩시안_2026-12-29/src/원화','brand':'브랜드디자인_랜딩시안_2026-12-29/src/원화','package':'패키지_랜딩시안_2026-12-29/src/원화','spring':'광고포스터_랜딩시안_2026-12-28/src/원본','136':'광고포스터_랜딩시안_2026-12-28/src/원본','day-night':'주야간_DayNight_개선시안_2026-12-29/원화','desk':'인포그래픽_랜딩시안_2026-12-30/원화','with':'디자인과걷다_랜딩시안_2026-12-31/src/원화','fields':'관심분야_가_디자인골목_2026-12-28/src/사진원본'}
 def prompts(k):
     o=[]
     if k in PO['A']:o+=[('포스터 그림 공통',PO['COMMON']),('포스터 장면',PO['A'][k])]
@@ -25,6 +25,7 @@ def prompts(k):
     if k in W:
         for f in sorted((B/W[k]).rglob('*.txt'),key=lambda f:(f.stem!='style',str(f))):
             if f.name=='log.txt' or '옛그림' in str(f) or f.stat().st_size>30000:continue
+            if k=='with' and f.stem=='walk':continue  # 시험용 지시문
             if k=='spring' and (f.stem[0] in 'pr' or f.stem in('공통도트','공통방')) or k=='136' and (f.stem[0]=='a' or f.stem=='공통사진'):continue
             o.append((str(f.relative_to(B/W[k]).with_suffix('')),f.read_text().strip()))
     return o
@@ -109,7 +110,7 @@ def body(k,up='../'):
 
 {li('`'+x+'`' if '저장소' not in x else x for x in g['원본'])}
 """
-ALL=[('일반 모집','root factory walk reserved red-stage bus-road e8 interactive'.split()),('이야기와 영상','chair film series 4cut night'.split()),('수업과 분야','dot-classroom dot90 fields blank type brand package goods'.split()),('광고와 정보','spring 136 day-night desk'.split())]
+ALL=[('일반 모집','root factory walk reserved red-stage bus-road e8 interactive'.split()),('이야기와 영상','chair film series 4cut night'.split()),('수업과 분야','dot-classroom dot90 fields blank type brand package goods'.split()),('광고와 정보','spring 136 day-night desk with'.split())]
 assert sorted(sum((x for _,x in ALL),[]))==sorted(P)
 def req(k):return f"""{REPO} 저장소를 내려받아 README.md, 공통지침.md, 페이지별/{k}.md를 순서대로 읽고 참고그림/{k}의 그림을 열어 본 뒤 작업해 줘.
 내려받을 수 없으면 이 Mac의 ~/Desktop/27컴그홍보/{G.name}/ 폴더를 읽어 줘.
@@ -165,7 +166,7 @@ def main():
 
 저장소에는 작은 참고 그림만 있다. 인쇄용 PDF와 영상 원본은 학과장 Mac과 각 비공개 저장소에 있다.
 
-기준일: 2026년 12월 30일. 모집 날짜와 서류는 2027년 1월 4일 공고와 대조해야 한다.
+기준일: {VJ['날짜']}. 모집 날짜와 서류는 2027년 1월 4일 공고와 대조해야 한다.
 """)
     (G/'SKILL.md').write_text(f"""---
 name: cgd-design-guides

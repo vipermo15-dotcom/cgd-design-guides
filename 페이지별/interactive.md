@@ -2,7 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/interactive/
 스타일 이름: type_3d
-지침서 버전: v1.0 (2026-12-30)
+지침서 버전: v1.1 (2026-12-31)
 
 AI가 여러 안을 펼치고 사람이 고른다. 끌어서 돌려 보는 카드 세 장이 상징이다.
 

@@ -1294,5 +1294,68 @@
     "audio": false
    }
   ]
+ },
+ "with": {
+  "cards": {
+   "n": 6,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
  }
 }

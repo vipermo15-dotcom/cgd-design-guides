@@ -2,7 +2,7 @@
 
 공개 페이지: https://vipermo15-dotcom.github.io/cgd-recruit-landing/walk/
 스타일 이름: walk_path (E6)
-지침서 버전: v1.0 (2026-12-30)
+지침서 버전: v1.1 (2026-12-31)
 
 큰 연필을 멘 사람이 걷고, 연필 끝에서 나온 주홍 선 하나가 끝까지 이어진다. 원서접수 문자에 넣는 기본 주소다.
 

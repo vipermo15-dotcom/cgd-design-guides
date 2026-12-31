@@ -31,5 +31,6 @@ A={
 '4cut':new('네컷만화_홍보물_2026-12-28','4cut'),'goods':new('굿즈_홍보물_2026-12-28','goods'),'blank':new('편집디자인_홍보물_2026-12-29','blank'),
 'type':new('타이포그래피_홍보물_2026-12-29','type'),'brand':new('브랜드디자인_홍보물_2026-12-29','brand'),'package':new('패키지_홍보물_2026-12-30','package'),
 'day-night':dict(cards=g(DN+'card?.png'),poster=g(DN+'poster.pdf'),leaf=g('주야간_DayNight_개선시안_2026-12-29/리플렛/*_A4.pdf'),v=[PUB/'day-night/day-night.mp4'],h=[]),
+'with':new('디자인과걷다_홍보물_2026-12-31','with'),
 'desk':dict(cards=g(D+'카드뉴스/*.png'),poster=g(D+'포스터/*.pdf'),leaf=g(D+'리플렛/*_A4.pdf'),v=[PUB/'desk/video.mp4'],h=[]),
 }
