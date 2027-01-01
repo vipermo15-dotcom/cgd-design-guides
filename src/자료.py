@@ -32,5 +32,6 @@ A={
 'type':new('타이포그래피_홍보물_2026-12-29','type'),'brand':new('브랜드디자인_홍보물_2026-12-29','brand'),'package':new('패키지_홍보물_2026-12-30','package'),
 'day-night':dict(cards=g(DN+'card?.png'),poster=g(DN+'poster.pdf'),leaf=g('주야간_DayNight_개선시안_2026-12-29/리플렛/*_A4.pdf'),v=[PUB/'day-night/day-night.mp4'],h=[]),
 'with':new('디자인과걷다_홍보물_2026-12-31','with'),
+**{k:new(d,k) for k,d in dict(say='할말은크게_홍보물_2027-01-01',focus='초점_홍보물_2027-01-01',forward='앞으로_홍보물_2027-01-01',build='내일을짓다_홍보물_2027-01-01',cell='한칸비움_홍보물_2027-01-01',brush='붓자국_홍보물_2027-01-01',pull='끌린다_홍보물_2027-01-01',zero='이륙_홍보물_2026-12-31').items()},
 'desk':dict(cards=g(D+'카드뉴스/*.png'),poster=g(D+'포스터/*.pdf'),leaf=g(D+'리플렛/*_A4.pdf'),v=[PUB/'desk/video.mp4'],h=[]),
 }

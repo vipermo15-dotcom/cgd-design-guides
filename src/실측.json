@@ -1357,5 +1357,527 @@
     "audio": false
    }
   ]
+ },
+ "say": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ]
+ },
+ "focus": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 2,
+   "mm": [
+    [
+     297,
+     420
+    ],
+    [
+     303,
+     426
+    ]
+   ],
+   "fonts": [
+    "DoHyeon-Regular",
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "DoHyeon-Regular",
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ]
+ },
+ "forward": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ]
+ },
+ "build": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ]
+ },
+ "cell": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 2,
+   "mm": [
+    [
+     297,
+     420
+    ],
+    [
+     303,
+     426
+    ]
+   ],
+   "fonts": [
+    "BlackHanSans-Regular",
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "BlackHanSans-Regular",
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ]
+ },
+ "brush": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ]
+ },
+ "pull": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    ""
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": true
+   }
+  ]
+ },
+ "zero": {
+  "cards": {
+   "n": 5,
+   "size": [
+    1080,
+    1350
+   ]
+  },
+  "poster": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     420
+    ]
+   ],
+   "fonts": [
+    "",
+    "NanumPen-Regular"
+   ]
+  },
+  "leaf": {
+   "files": 1,
+   "mm": [
+    [
+     297,
+     210
+    ],
+    [
+     297,
+     210
+    ]
+   ],
+   "fonts": [
+    "NanumPen-Regular",
+    "Pretendard-Black",
+    "Pretendard-Bold",
+    "Pretendard-Medium"
+   ]
+  },
+  "v": [
+   {
+    "file": "film-v.mp4",
+    "size": [
+     1080,
+     1920
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ],
+  "h": [
+   {
+    "file": "film-w.mp4",
+    "size": [
+     1920,
+     1080
+    ],
+    "fps": 30.0,
+    "sec": 30.0,
+    "audio": false
+   }
+  ]
  }
 }
